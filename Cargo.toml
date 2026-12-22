@@ -1,0 +1,11 @@
+[package]
+name = "ike-grid"
+version = "0.8.0"
+edition = "2024"
+description = "Eisenhower priority grid in the terminal, per folder. No dependencies."
+
+# Deliberately empty: std only, so building never touches a package registry.
+[dependencies]
+
+[profile.release]
+strip = true
